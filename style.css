@@ -1,0 +1,144 @@
+body{background-color: aqua;
+text-align: center;}
+.head{background-color:brown ;
+ text-align: center;   
+font-size: 60px;
+width: 500px;
+height: 100px;
+padding: 20px;
+font-weight: 400;
+border-radius: 20px;
+display: flex;
+justify-content: center;
+}
+.content{
+
+background-color: rgb(18, 141, 141);
+padding: 20px;
+font-size: 50px;
+color: blueviolet;
+height: max-content;
+width: max-content;
+border-radius: 10px;
+margin: auto;
+text-decoration:dotted;
+margin-top: 40px;
+margin-bottom: 20px;
+
+}
+
+
+
+
+
+.btn{
+text-decoration: none;
+background-color:#2d1faa;
+color: black;
+border: 2px solid brown;
+font-size: 40px;
+height: 60px;
+width: 40px;
+}
+.kres{
+font-size: 50px;
+text-align: right;
+color: brown;
+}
+.pg{
+font-size: 30px;
+text-align: right;
+color: brown;
+}
+.foot{
+background-color: #2d1faa;
+color: #FAB95B;
+font-size: 30px;
+padding: 20px 25px;
+border-radius: 10px;
+height: 500px;
+}
+#ali{
+background-color: goldenrod;
+color: rgb(153, 9, 9);
+font-size: larger;
+height: 700px;
+border-radius: 10px;
+border: 2px dashed white;
+margin-top: 2000px;
+padding: 50px;}
+#about{
+background-color: rgb(183, 223, 223);
+padding: 20px;
+font-size: 30px;
+color: rgb(131, 13, 19);
+height: 500px;
+width: max-content;
+border-radius: 10px;
+margin: auto;
+text-decoration: none;
+margin-top: 40px;
+}
+#Loss{
+background-color: rgb(18, 141, 141);
+padding: 20px;
+font-size: 10px;
+color: rgb(131, 13, 19);
+height: max-content;
+width: max-content;
+border-radius: 10px;
+margin: auto;
+text-decoration: none;
+margin-top: 40px;
+font-size: larger;
+}
+#Gain{
+background-color: rgb(18, 141, 141);
+padding: 20px;
+font-size: 10px;
+color: rgb(131, 13, 19);
+height: max-content;
+width: max-content;
+border-radius: 10px;
+margin: auto;
+text-decoration: none;
+margin-top: 40px;
+font-size: larger;
+}
+
+#Plan{
+background-color: rgb(18, 141, 141);
+padding: 20px;
+font-size: 10px;
+color: rgb(131, 13, 19);
+height: 150px;
+width: max-content;
+border-radius: 10px;
+margin:auto;
+text-decoration: none;
+margin-top: 40px;
+font-size: larger;
+gap: 30px;
+}
+.hero image{
+text-align: left;
+padding: 0%;
+
+}
+.info{
+font-size: 50px;
+
+}
+#حجز{
+background-color: #2d1faa;
+
+}
+#بحث{
+    background-color: #0abd37;
+}
+.messi{  
+    display:inline-table ;
+    width: 150px;
+    height: 150px;
+    display: contents;
+}
